@@ -21,7 +21,7 @@ redirect_from:
     .pub-panel.active{display:block;}
 </style>
 
-Hi there, I’m Yuchen! I’m a CS PhD student at Georgia Tech, advised by Prof. [Bo Zhu](https://faculty.cc.gatech.edu/~bozhu/). Before that, I obtained my BSc in CS from Peking University. I was fortunate to work with Prof. [Baoquan Chen](https://baoquanchen.info/) during my undergraduate research.
+Hi there, I’m Yuchen! I’m a CS PhD candidate at Georgia Tech, advised by Prof. [Bo Zhu](https://faculty.cc.gatech.edu/~bozhu/). Before that, I obtained my BSc in CS from Peking University. I was fortunate to work with Prof. [Baoquan Chen](https://baoquanchen.info/) during my undergraduate research.
 
 My research focuses on high-performance computing for computer graphics, spanning physics-based simulation, generative AI, and AI agents. I develop efficient numerical algorithms and GPU systems for real-time simulation and fast generation, and study how AI agents can build correct and efficient high-performance graphics code.
 
@@ -38,9 +38,10 @@ My research focuses on high-performance computing for computer graphics, spannin
         </div>
         <div id='paperinfo'>
           <b>GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation</b><br />
-          <i>arXiv 2026</i><br />
-          <b>Yuchen Sun</b>, Jinjin He, Sinan Wang, Bo Zhu<br />
+          <i>ICLR 2027</i><br />
+          <b>Yuchen Sun</b>, Sinan Wang, Jinjin He, Bo Zhu<br />
           <a nonsmooth="1" href="https://arxiv.org/abs/2609.35639" class="">Paper</a>
+          <a nonsmooth="1" href="https://github.com/yuchen203/gpu_phys_bench" class="">Code</a>
           <a nonsmooth="1" href="/projects/gpuphysbench/" class="">Project Page</a>
         </div>
       </div>
@@ -79,9 +80,10 @@ My research focuses on high-performance computing for computer graphics, spannin
         </div>
         <div id='paperinfo'>
           <b>GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation</b><br />
-          <i>arXiv 2026</i><br />
-          <b>Yuchen Sun</b>, Jinjin He, Sinan Wang, Bo Zhu<br />
+          <i>ICLR 2027</i><br />
+          <b>Yuchen Sun</b>, Sinan Wang, Jinjin He, Bo Zhu<br />
           <a nonsmooth="1" href="https://arxiv.org/abs/2609.35639" class="">Paper</a>
+          <a nonsmooth="1" href="https://github.com/yuchen203/gpu_phys_bench" class="">Code</a>
           <a nonsmooth="1" href="/projects/gpuphysbench/" class="">Project Page</a>
         </div>
       </div>

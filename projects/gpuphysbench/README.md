@@ -16,7 +16,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 维护与部署
 
-- `index.html`：论文内容、作者、表格、引用和分享元数据。顶部按作者要求仅放一个 arXiv 按钮。
+- `index.html`：论文内容、作者、表格、引用和分享元数据。顶部提供 arXiv 和 Code 按钮。
 - `styles.css`、`script.js`：排版和复制引用功能。
 - `assets/`：从论文导出的图片、总览 PDF 和分类性能 SVG。
 - `../../_pages/about.md`：主页 Research 列表中的论文入口。
