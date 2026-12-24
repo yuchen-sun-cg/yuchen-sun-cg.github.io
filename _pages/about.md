@@ -90,6 +90,34 @@ My research focuses on high-performance computing for computer graphics, spannin
       <br />
       <div id='paper' style="display: flow-root;">
         <div>
+          <img id="paperimg" src="/images/smno.jpg" alt="Separable Green's kernel factorization and solutions for Poisson and Darcy flow problems"/>
+        </div>
+        <div id='paperinfo'>
+          <b>Learning Green's Operators with Separable Modulated Kernels</b><br />
+          <i>ICLR 2027</i><br />
+          Jinjin He, Sinan Wang, <b>Yuchen Sun</b>, Minseo Kim, Bo Zhu<br />
+          <a nonsmooth="1" href="https://openreview.net/forum?id=2oXQBpAs9J" class="">OpenReview</a>
+          <a nonsmooth="1" href="https://jinjinhe2001.github.io/smno/" class="">Project Page</a>
+        </div>
+      </div>
+      <br />
+      <div id='paper' style="display: flow-root;">
+        <div>
+          <img id="paperimg" src="/images/locosplat.jpg" alt="LoCoSplat reconstruction results compared with other methods on three RealEstate10K scenes"/>
+        </div>
+        <div id='paperinfo'>
+          <b>LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning</b><br />
+          <i>ICLR 2027</i><br />
+          Sinan Wang*, Jinjin He*, <b>Yuchen Sun</b>, Duowen Chen, Shenyifan Lu, Bo Zhu<br />
+          <a nonsmooth="1" href="https://arxiv.org/abs/2610.04351" class="">Paper</a>
+          <a nonsmooth="1" href="https://github.com/swang3081/LoCoSplat" class="">Code</a>
+          <a nonsmooth="1" href="https://huggingface.co/swang3081/LoCoSplat" class="">Models</a>
+          <a nonsmooth="1" href="https://sinanw.com/locosplat/" class="">Project Page</a>
+        </div>
+      </div>
+      <br />
+      <div id='paper' style="display: flow-root;">
+        <div>
           <img id="paperimg" src="/images/nhmo.jpg" alt="Neural Harmonic Measure Operator overview"/>
         </div>
         <div id='paperinfo'>
