@@ -96,7 +96,6 @@ My research focuses on high-performance computing for computer graphics, spannin
           <b>Learning Green's Operators with Separable Modulated Kernels</b><br />
           <i>ICLR 2027</i><br />
           Jinjin He, Sinan Wang, <b>Yuchen Sun</b>, Minseo Kim, Bo Zhu<br />
-          <a nonsmooth="1" href="https://openreview.net/forum?id=2oXQBpAs9J" class="">OpenReview</a>
           <a nonsmooth="1" href="https://jinjinhe2001.github.io/smno/" class="">Project Page</a>
         </div>
       </div>
