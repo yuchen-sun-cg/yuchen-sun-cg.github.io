@@ -63,13 +63,14 @@ My research focuses on high-performance computing for computer graphics, spannin
       <br />
       <div id='paper'>
         <div>
-          <img id="paperimg" src="../images/cfm.png" alt="cfm"/>
+          <img id="paperimg" src="../images/neural_fluid.png" alt="neural_fluid"/>
         </div>
         <div id='paperinfo'>
-          <b>A Few-Step Generative Model on Cumulative Flow Maps</b><br />
-          <i>ACM Transactions on Graphics (SIGGRAPH 2026)</i><br />
-          Zhiqi Li*, Duowen Chen*, <b>Yuchen Sun*</b>, Bo Zhu<br />
-          <a nonsmooth="1" href="https://dl.acm.org/doi/10.1145/3811380" class="">Paper</a>
+          <b>Neural Fluidic System Design and Control with Differentiable Simulation</b><br />
+          <i>NeurIPS 2024</i><br />
+          Yifei Li, <b>Yuchen Sun</b>, Pingchuan Ma, Eftychios Sifakis, Tao Du, Bo Zhu, Wojciech Matusik<br />
+          <a nonsmooth="1" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/9a379c1b05793d1c42dc832269834515-Paper-Conference.pdf" class="">Paper</a>
+          <a nonsmooth="1" href="https://people.csail.mit.edu/liyifei/publication/neuralfluid/" class="">Project Page</a>
         </div>
       </div>
     </div>
