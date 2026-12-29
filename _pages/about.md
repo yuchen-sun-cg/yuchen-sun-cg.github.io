@@ -23,7 +23,7 @@ redirect_from:
 
 Hi there, I’m Yuchen! I’m a CS PhD candidate at Georgia Tech, advised by Prof. [Bo Zhu](https://faculty.cc.gatech.edu/~bozhu/). Before that, I obtained my BSc in CS from Peking University. I was fortunate to work with Prof. [Baoquan Chen](https://baoquanchen.info/) during my undergraduate research.
 
-My research focuses on high-performance computing for computer graphics, spanning physics-based simulation, generative AI, and AI agents. I develop efficient numerical algorithms and GPU systems for real-time simulation and fast generation, and study how AI agents can build correct and efficient high-performance graphics code.
+My research focuses on physics simulation, high-performance computing, and LLM agents. I develop efficient numerical algorithms and GPU systems for real-time simulation, and study how AI agents can generate correct and efficient physics simulation code.
 
 <div class='pub-tabs'>
   <button type='button' class='pub-tab active' data-target='pub-selected'>Selected Publications</button>
